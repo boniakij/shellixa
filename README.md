@@ -26,14 +26,14 @@ Everything you need to know about Shellixa is available in our [Documentation Ce
 
 ## 📦 Installation
 
-To install Shellixa on Ubuntu/Debian:
+For Linux source installation:
 
 ```bash
-sudo apt update
-sudo apt install ./shellixa_1.0.0_amd64.deb
+chmod +x linux/install.sh
+./linux/install.sh
 ```
 
-For other distributions (Fedora, AppImage, or Source), see the **[Full Installation Guide](docs/13-installation.md)**.
+For manual setup and future package-based installation, see the **[Full Installation Guide](docs/13-installation.md)**.
 
 ## 🤝 Contributing
 
